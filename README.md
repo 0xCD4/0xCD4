@@ -88,6 +88,7 @@ Do the archive, building and shadows support the 1915 label on this Parliament p
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-more-labs-dark.png"><img src="assets/h-more-labs-light.png" height="46" alt="More labs"></picture></h2>
 
 - **[Linux Kernel Exploitation CTF Lab](https://github.com/0xCD4/kernel-ctf-lab)**<br>Five buggy kernel modules in QEMU, with mitigations turned on one at a time.
+- **[Kernel-Linux](https://github.com/0xCD4/Kernel-Linux)**<br>Eight small steps into the kernel, each tested in QEMU on six kernel releases.
 - **[Operation Glass Harbor](https://github.com/0xCD4/operation-glass-harbor)**<br>A made-up incident to investigate. All the people, domains and logs in it are fake.
 - **[OWASP LLM Security Lab](https://github.com/0xCD4/OWASPLLMsecurity)**, in Turkish<br>One lab per item of the OWASP Top 10 for LLM Applications 2025. It runs locally with a built-in simulator, so you don't need an API key.
 - **[RAGPoison Lab](https://github.com/0xCD4/RAGPoison-Lab)**, in Turkish<br>Try to slip a poisoned document into a chatbot's knowledge base.
